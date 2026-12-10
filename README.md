@@ -31,4 +31,4 @@ GitHub Pages: شاخهٔ `main`، پوشهٔ `/ (root)`؛ فایل `.nojekyll` �
 
 تصاویر: Unsplash. فونت: Vazirmatn، با مجوز SIL Open Font License (فایل مجوز کنار فونت).
 
-طراحی و سئو سایت توسط: [مهدی توکلی](https://mahditavakoli.ir/).
+طراحی و سئو سایت توسط: مهدی توکلی.
